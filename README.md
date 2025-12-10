@@ -1,11 +1,11 @@
+## Demo
+
+Project demo video: https://drive.google.com/file/d/1V38Gv2S8YSVXFNHfHzB9I_P2B7iYEmsp/view?usp=sharing
+
 # AI Storyteller for Kids
 
 An intelligent storytelling system that generates age-appropriate children's stories (ages 5-10) with AI-generated illustrations. Built with LangChain, LangGraph, FastAPI, and React.
 
-
-## Demo
-
-Project demo video: https://drive.google.com/file/d/1V38Gv2S8YSVXFNHfHzB9I_P2B7iYEmsp/view?usp=sharing
 
 ## Overview
 
