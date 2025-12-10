@@ -1,0 +1,75 @@
+.app {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.error-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.error-card {
+  background: rgba(255, 251, 240, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 28px;
+  box-shadow: 0 8px 32px rgba(179, 157, 219, 0.2);
+  padding: 2.5rem;
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  border: 2px solid #B39DDB;
+  /* Subtle paper texture */
+  background-image: 
+    radial-gradient(circle at 1px 1px, rgba(0,0,0,0.02) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.error-card h2 {
+  color: #e74c3c;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 700;
+}
+
+.error-card p {
+  color: #5D4E75;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  font-family: 'Nunito', sans-serif;
+}
+
+.retry-btn {
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #FFA726 0%, #FFB74D 50%, #FFD54F 100%);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(255, 183, 77, 0.4);
+  transition: all 0.3s ease;
+  font-family: 'Nunito', sans-serif;
+}
+
+.retry-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(255, 183, 77, 0.5);
+}
+
